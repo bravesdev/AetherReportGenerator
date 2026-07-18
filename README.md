@@ -12,7 +12,7 @@ O **Aether Report Generator** é uma aplicação desktop corporativa de alta per
 
 ##  Principais Funcionalidades
 
-*  **Autenticação e Licenciamento Restrito:** Sistema de login com validação de código de segurança (OTP) enviado via e-mail, exclusivo para o domínio corporativo `@valenet.com.br`. Geração automática de licença local (`ident.lic`).
+*  **Autenticação e Licenciamento Restrito:** Sistema de login com validação de código de segurança (OTP) enviado via e-mail, exclusivo para o domínio corporativo `@suaorganizcao.com`. Geração automática de licença local (`ident.lic`).
 *  **Live Preview em Tempo Real:** Integração nativa com **Microsoft WebView2** para pré-visualização instantânea do relatório enquanto os dados são preenchidos pelo operador.
 *  **Diagnóstico de Hardware e Laudos:** Módulo dedicado para registro de testes de componentes técnicos (CPU, RAM, HD/SSD — status de *OK* ou *Falha*), alimentação, voltagem, números de série e parecer técnico.
 * **Gestão de Mídias e Assinaturas:** Suporte para anexo de múltiplas fotos de evidência técnica, inserção automática de logo corporativa e assinatura digital diretamente no documento.
